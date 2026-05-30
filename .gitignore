@@ -1,0 +1,21 @@
+# Spring Boot
+backend/target/
+backend/.idea/
+backend/*.iml
+
+# Flutter
+frontend/.dart_tool/
+frontend/build/
+frontend/.flutter-plugins
+frontend/.flutter-plugins-dependencies
+
+# Android Studio
+.idea/
+*.iml
+
+# VSCode
+.vscode/
+
+# Windows
+Thumbs.db
+Desktop.ini

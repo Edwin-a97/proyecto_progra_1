@@ -1,0 +1,5 @@
+digraph Pedidos {
+rankdir=LR;
+node [shape=box, style=filled, fillcolor=lightblue];
+pedido1 [label="Pedido 1\nPeten -> Coban\nCajas: 2\nEstado: Completado"];
+}

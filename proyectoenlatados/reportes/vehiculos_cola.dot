@@ -1,0 +1,7 @@
+digraph Vehiculos {
+rankdir=LR;
+node [shape=box, style=filled, fillcolor=lightcyan];
+vehP456 [label="P456\nNissan Frontier"];
+vehP123 [label="P123\nToyota Hilux"];
+vehP456 -> vehP123;
+}

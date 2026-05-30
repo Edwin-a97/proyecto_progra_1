@@ -1,0 +1,7 @@
+digraph Repartidores {
+rankdir=LR;
+node [shape=box, style=filled, fillcolor=lightgreen];
+rep1 [label="1\nCarlos Ramirez"];
+rep2 [label="2\nLuis Diaz"];
+rep1 -> rep2;
+}
